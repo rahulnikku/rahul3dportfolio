@@ -1,39 +1,21 @@
-# Rahul Sharma — 3D Artist Portfolio
+# Rahul Sharma — 3D Artist Portfolio (Premium v2)
 
-A responsive Next.js portfolio starter based on the structure and visual direction of the supplied Framer portfolio.
+A custom Next.js portfolio with a cinematic dark art direction, metallic warm accents, generated CGI artwork, responsive layouts, scroll reveal, hover states, and a compact custom cursor on desktop.
 
 ## Run locally
-1. Install Node.js (LTS).
-2. Extract this folder.
-3. Open a terminal inside this folder and run:
-   ```bash
-   npm install
-   npm run dev
-   ```
-4. Open http://localhost:3000
+```bash
+npm install
+npm run dev
+```
+Open http://localhost:3000
 
-## Add your portfolio renders
-Replace these image files in `public/images/` with your own renders (keep the same filenames):
-- `kangan.jpg`
-- `cap.jpg`
-- `lamp.jpg`
-- `camera.jpg`
-
-If you do not have all four renders yet, add your images later. Use landscape or square images for best results.
-
-## Update your details
-Edit `app/page.jsx` to change project names, descriptions, education, tools, services, phone number and email.
-Put your CV PDF at `public/cv.pdf`, then add a CV link in the navigation if needed.
+## Personalize before publishing
+- Replace images in `public/images/` with your original high-resolution renders. Keep filenames or update `app/page.jsx`.
+- Edit the project descriptions, software, education and contact details in `app/page.jsx`.
+- The current artwork is concept artwork generated for this design direction, not Rahul's actual portfolio work. Replace it with your own renders before presenting it as completed client work.
+- Update the email address and contact information to the correct details.
 
 ## Deploy to Vercel
-1. Create a GitHub repository and upload the contents of this folder.
-2. Sign in at https://vercel.com and choose **Add New → Project**.
-3. Import your GitHub repository.
-4. Vercel should detect Next.js automatically. Keep the default build settings.
-5. Click **Deploy**.
-
-No environment variables are required.
-
-## Notes
-- This is a custom-coded starting point, not an automatic import of your Framer project.
-- The project cards currently link to an email enquiry. Individual case-study pages can be added when you provide each project's process images and details.
+1. Push the folder contents to a GitHub repository.
+2. In Vercel, choose Add New → Project and import the repository.
+3. Keep the detected Next.js defaults and click Deploy.
